@@ -6,7 +6,7 @@ Welcome to the JCIO wiki! This wiki will contains all the information about how 
 * Classes - The 'Classes' folder contains all the information about function you can use.
 * Tutorials - The 'Tutorials' folder contains small tutorials that are not plugin related.
 * Error - The 'Error' folder contains information about all the posible errors.
-<br />
+
 The wiki also contains a FAQ and some other information about the project.
 <br />
 <br />
