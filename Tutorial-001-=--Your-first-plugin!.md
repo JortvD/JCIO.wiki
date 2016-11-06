@@ -1,6 +1,7 @@
 Creating a plugin is very easy! Well, you have to know some Java syntax though. As I've got a lot of inspiration from Bukkit, people who know how to use Bukkit may find this a lot easier. The tutorial is devided into multiple steps with every step explaining what to do and what it does. 
-
-WARNING: For all the tutorials I use Eclipse, link: https://eclipse.org/downloads/. It is easy to use but has a LOT of features. It is also neatly designed, and is fully customizable.
+<br />
+<br />
+**WARNING:** For all the tutorials I use Eclipse, link: https://eclipse.org/downloads/. It is easy to use but has a LOT of features. It is also neatly designed, and is fully customizable.
 You'll also need to have some knowledge of the Java syntax.
 <br />
 <br />
