@@ -2,7 +2,7 @@
 <br />
 [FAQ](https://github.com/JortHub/JCIO/wiki/FAQ)
 <br />
-**Basic:**
+**Plugins:**
 <br />
 &nbsp;&nbsp;&nbsp;[Tutorial 001 = Your first plugin!](https://github.com/JortHub/JCIO/wiki/Tutorial-001-=--Your-first-plugin!)
 <br />
