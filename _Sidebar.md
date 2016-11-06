@@ -4,4 +4,4 @@
 <br />
 **Basic:**
 <br />
-&nbsp;&nbsp;[Tutorial 001](https://github.com/JortHub/JCIO/wiki/Tutorial-001-=--Your-first-plugin!)
+&nbsp;&nbsp;&nbsp;[Tutorial 001 = Your first plugin!](https://github.com/JortHub/JCIO/wiki/Tutorial-001-=--Your-first-plugin!)
