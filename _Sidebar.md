@@ -1,4 +1,7 @@
 [Home](https://github.com/JortHub/JCIO/wiki)
+<br />
 [FAQ](https://github.com/JortHub/JCIO/wiki/FAQ)
-** Basic **
+<br />
+**Basic**
+<br />
   [Tutorial 001](https://github.com/JortHub/JCIO/wiki/Tutorial-001-=--Your-first-plugin!)
