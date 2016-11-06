@@ -7,7 +7,7 @@ This tutorial will explain how to read from the console/write from the console. 
 <br />
 **Writing:**
 <br />
-There are multiple ways to write to the console. For just printing a line of text I suggest you use `Console.println(String s)`. You can also choose the users who 'says' it: `Console.println(ConsoleUser user, String s)`. The users you can choose from are: `ConsoleUser.System` has the `SYS` prefix, `ConsoleUser.User` has the `YOU` prefix, `ConsoleUser.Empty` has no prefix, `ConsoleUser.Error` has the `ERR` prefix. You can also write text to the Console without a prefix by using `Console.write(String s)` or `Console.writeln(String s)`.
+There are multiple ways to write to the console. For just printing a line of text I suggest you use `Console.println(String s)`. You can also choose the user who 'says' it, with: `Console.println(ConsoleUser user, String s)`. The users you can choose from are: `ConsoleUser.System` has the `SYS` prefix, `ConsoleUser.User` has the `YOU` prefix, `ConsoleUser.Empty` has no prefix, `ConsoleUser.Error` has the `ERR` prefix. You can also write text to the Console without a prefix by using `Console.write(String s)` or `Console.writeln(String s)`.
 <br />
 <br />
 **Reading:**
