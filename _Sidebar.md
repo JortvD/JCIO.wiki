@@ -9,3 +9,5 @@
 &nbsp;&nbsp;&nbsp;[ClassNotFoundError](https://github.com/JortHub/JCIO/wiki/ClassNotFoundError)<br />
 &nbsp;&nbsp;&nbsp;[CommandUsedError](https://github.com/JortHub/JCIO/wiki/CommandUsedError)<br />
 &nbsp;&nbsp;&nbsp;[ConfigLoadingError](https://github.com/JortHub/JCIO/wiki/ConfigLoadingError)<br />
+&nbsp;&nbsp;&nbsp;[ExistingSettingError](https://github.com/JortHub/JCIO/wiki/ExistingSettingError)<br />
+&nbsp;&nbsp;&nbsp;[InvalidParameterError](https://github.com/JortHub/JCIO/wiki/InvalidParameterError)<br />
