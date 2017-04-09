@@ -13,3 +13,5 @@
 **Classes:**
 <br />
 **Errors:**
+<br />
+&nbsp;&nbsp;&nbsp;[ClassNotFoundError](https://github.com/JortHub/JCIO/wiki/ClassNotFoundError)
