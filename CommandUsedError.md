@@ -1,0 +1,2 @@
+# CommandUsedError<br />
+The CommandUsedError is thrown when a Command is created that is already used. Instead of adding it, it will throw this error. This error will also be thrown when there are already aliases used that are the same as the new command.
