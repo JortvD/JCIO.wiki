@@ -18,5 +18,5 @@
 &nbsp;&nbsp;&nbsp;[10: The plugin system](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
 &nbsp;&nbsp;&nbsp;[11: Creating configs](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
 &nbsp;&nbsp;&nbsp;[12: Learn from your errors](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
-&nbsp;&nbsp;&nbsp;[Tutorial 13 - Debugging](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
-&nbsp;&nbsp;&nbsp;[Tutorial 14 - The settings system](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
+&nbsp;&nbsp;&nbsp;[13: Debugging](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
+&nbsp;&nbsp;&nbsp;[14: The settings system](https://github.com/JortHub/JCIO/wiki/Tutorial-002-=-The-Console)<br />
