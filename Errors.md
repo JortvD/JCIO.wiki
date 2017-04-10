@@ -1,5 +1,5 @@
 # Errors
-This pages contains all the possible errors and information about them.<br />
+This pages contains all the possible errors and information about them. When your create an error you can use multiple methods to print information about the error. With Error#print() you can print all the basic information about the error. This is a unique method for every error type. With Error#event() all the ErrorThrownEvents will be executed. With Error#printHelp() the help String will be printed and with Error#printError(String, String) you can print the error and the cause of the error. At last there is Error#printStackTrace() to print the stack trace of the error.<br />
 <br />
 ## ClassNotFoundError
 The ClassNotFoundError is thrown when the main class, specified in the plugin description file, wasn't found. When it is thrown it will also display it's cause.<br />
