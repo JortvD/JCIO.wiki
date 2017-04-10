@@ -1,2 +1,0 @@
-# ConfigLoadingError<br />
-The ConfigLoadingError will be thrown when there was an error while loading a config. It will a first print the error. After that it will also print the file, the line and the colom.
